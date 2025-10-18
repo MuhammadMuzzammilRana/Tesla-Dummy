@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tesla Webpage</title>
+
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- Use system sans-serif font -->
+    <style>
+      * {
+        font-family: sans-serif;
+      }
+    </style>
+  </head>
+
+  <body class="bg-white text-black">
+    <!-- Navigation -->
+    <nav class="flex justify-around items-center py-4 shadow-sm">
+      <!-- Logo -->
+      <div class="logo">
+        <img
+          src="./img/images-removebg-preview.png"
+          alt="Tesla Logo"
+          style="width: 120px; height: 24px"
+        />
+      </div>
+
+      <!-- Navigation Links -->
+      <div class="links hidden lg:block">
+        <ul class="flex gap-6 text-sm font-medium">
+          <li class="cursor-pointer hover:underline">Vehicles</li>
+          <li class="cursor-pointer hover:underline">Energy</li>
+          <li class="cursor-pointer hover:underline">Charging</li>
+          <li class="cursor-pointer hover:underline">Discover</li>
+          <li class="cursor-pointer hover:underline">Shop</li>
+        </ul>
+      </div>
+
+      <!-- Icons -->
+      <div class="links hidden lg:block">
+        <ul class="flex gap-4 text-lg">
+          <li class="cursor-pointer">
+            <i class="fa-regular fa-circle-question"></i>
+          </li>
+          <li class="cursor-pointer"><i class="fa-solid fa-globe"></i></li>
+          <li class="cursor-pointer"><i class="fa-solid fa-user"></i></li>
+        </ul>
+      </div>
+      <button class="block lg:hidden bg-[#4c5c6c] px-7 py-3 text-white">MENU</button>
+    </nav>
+
+    <!-- Hero Section with Background Image -->
+    <header
+      class="h-screen bg-[url('https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Promo-Meet-Model-Y-Desktop.jpg')] bg-center bg-cover bg-no-repeat flex items-start justify-center"
+    >
+      <!-- Overlay Text -->
+      <div class="text-center text-white p-6 rounded w-[90%] md:w-[30%]">
+        <h1 class="text-4xl md:text-5xl font-bold mb-4">Meet Model Y</h1>
+        <p class="text-lg md:text-xl mb-4">Electric Midsize SUV</p>
+
+        <!-- Order Now (Blue) -->
+        <button
+          class="mt-2 px-6 py-2 bg-blue-600 text-white font-semibold rounded hover:bg-blue-700 transition"
+        >
+          Order Now
+        </button>
+        <!-- Learn More (White) -->
+        <button
+          class="mt-4 px-6 py-2 bg-white text-black font-semibold rounded hover:bg-gray-100 transition"
+        >
+          Learn More
+        </button>
+      </div>
+    </header>
+    <br />
+
+    <section
+      class="sec1 bg-[url('https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Card-Model-S-Desktop-US.png')] bg-center bg-cover bg-no-repeat h-[450px] w-[990px] rounded-md mx-auto text-white flex items-end pl-4 pb-3"
+    >
+      <div class="div">
+        <h2 class="text-2xl md:text-5xl font-bold mb-4">Model S</h2>
+        <h6
+          class="text-[20px] font-bold underline decoration-[3px] decoration-white transition-colors duration-300 hover:decoration-black hover:text-black"
+        >
+          3.99% APR Available
+        </h6>
+        <!-- Order Now (Blue) -->
+        <button
+          class="mt-2 px-6 py-2 bg-blue-600 text-white font-semibold rounded hover:bg-blue-700 transition"
+        >
+          Order Now
+        </button>
+        <!-- Learn More (White) -->
+        <button
+          class="mt-4 px-6 py-2 bg-white text-black font-semibold rounded hover:bg-gray-100 transition"
+        >
+          Learn More
+        </button>
+      </div>
+    </section>
+    <br />
+    <div class="sec2 flex justify-around">
+      <div
+        class="card1 lg:w-[508px] w-[100%] h-[260px] pl-[20px] pt-[20px] pr-[30px] bg-gray-100 rounded-lg flex justify-around items-center"
+      >
+        <div class="div">
+          <h3 class="text-[30px] font-bold">Current Offers</h3>
+          <p class="text-[19px] text-[#5c5e62]">
+            Limited inventory. Take delivery today.
+          </p>
+          <button
+            class="mt-4 px-6 py-2 bg-white w-[252px] text-black font-semibold rounded hover:bg-gray-300 transition"
+          >
+            Learn More
+          </button>
+        </div>
+        <div class="img flex items-center hidden lg:block">
+          <img
+            src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Grid-Current-Offers.jpg"
+            alt="Current Offers"
+            height="160"
+            width="200"
+          />
+        </div>
+      </div>
+
+      <div
+        class="card1 lg:w-[508px] w-[100%] h-[260px] pl-[20px] pt-[20px] pr-[30px] bg-gray-100 rounded-lg flex justify-around items-center"
+      >
+        <div class="div">
+          <h3 class="text-[30px] font-bold">Annual Sharehold Meeting</h3>
+          <p class="text-[19px] text-[#5c5e62]">
+            The future of Tesla is in your hands. Learn why your vote matters.
+          </p>
+          <button
+            class="mt-4 px-6 py-2 bg-white w-[252px] text-black font-semibold rounded hover:bg-gray-300 transition"
+          >
+            Learn More
+          </button>
+        </div>
+        <div class="img flex items-center hidden lg:block">
+          <img
+            src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/ASM-2025-Homepage-Grid-US.jpg"
+            alt="Annual Sharehold Meeting"
+            style="height: 220px; width: 270px"
+          />
+        </div>
+      </div>
+    </div>
+
+    <br />
+    <div class="sec3 flex justify-around">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d29641542.424796246!2d63.92149031946923!3d24.920064!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2s!4v1760732777669!5m2!1sen!2s"
+        width="1090"
+        height="450"
+        style="border: 0"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        class="rounded-md"
+      ></iframe>
+    </div>
+    <br>
+    <div class="text ml-[30px]">
+      <h2 class="text-[35px] font-bold">Find Your Charge</h2>
+      <p class="text-[19px] text-[#5c5e62]">
+        View the network of Tesla Superchargers and Destination Chargers
+        available near you.
+      </p>
+    </div>
+
+    <div class="foot mt-[200px] mb-[30px]">
+      <ul class="flex justify-center gap-3 text-[#5c5e62] text-[16px] font-bold">
+        <li>Tesla &copy; 2025</li>
+        <li>Privacy and Legal</li>
+        <li>Vehicles Recall</li>
+        <li>Contact</li>
+        <li>News</li>
+        <li>Get Updates</li>
+        <li>Locations</li>
+        <li>Learn</li>
+      </ul>
+    </div>
+  </body>
+</html>
